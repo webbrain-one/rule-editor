@@ -1,3 +1,5 @@
+
+
 # 规则设计器
 
 > 参考 [URule](http://urule.bstek.com/index.html)
@@ -20,4 +22,6 @@
 npm install # 安装
 
 npm start # 启动
+
+npm run build # 构建
 ```
